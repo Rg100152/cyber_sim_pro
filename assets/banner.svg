@@ -1,0 +1,74 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1400" height="420" viewBox="0 0 1400 420" role="img" aria-label="Cyber-Settings Simulator Banner">
+  <defs>
+    <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#040a09"/>
+      <stop offset="55%" stop-color="#091a17"/>
+      <stop offset="100%" stop-color="#020505"/>
+    </linearGradient>
+    <linearGradient id="neon" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#00ff88"/>
+      <stop offset="45%" stop-color="#00e5ff"/>
+      <stop offset="100%" stop-color="#7cff6b"/>
+    </linearGradient>
+    <filter id="glow">
+      <feGaussianBlur stdDeviation="4" result="blur"/>
+      <feMerge>
+        <feMergeNode in="blur"/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
+    <pattern id="grid" width="26" height="26" patternUnits="userSpaceOnUse">
+      <path d="M 26 0 L 0 0 0 26" fill="none" stroke="#103d32" stroke-width="1" opacity="0.45"/>
+    </pattern>
+  </defs>
+  <rect width="1400" height="420" rx="22" fill="url(#bg)"/>
+  <rect x="14" y="14" width="1372" height="392" rx="16" fill="url(#grid)" stroke="#155244" stroke-width="2"/>
+
+  <!-- matrix text -->
+  <g fill="#00ff88" font-family="DejaVu Sans Mono, monospace" font-size="15" opacity="0.28">
+    <text x="48" y="52">0x4F2A 9C1D A7B3 11E0 55FA 7C2D  C0DE  BEEF  1337  ADBD</text>
+    <text x="48" y="388">SYSTEM.SECURE.GLOBAL // VIRTUAL USB HANDSHAKE // IME REPAIR ENGINE</text>
+    <text x="1040" y="52">ZERO REAL HARDWARE LINK</text>
+    <text x="1215" y="388">v4.5</text>
+  </g>
+
+  <!-- phone icon -->
+  <g transform="translate(95,95)" filter="url(#glow)">
+    <rect x="0" y="0" width="170" height="220" rx="22" fill="#071412" stroke="#00ff88" stroke-width="3.5"/>
+    <rect x="18" y="26" width="134" height="145" rx="10" fill="#03100d" stroke="#00e5ff" stroke-width="2.5"/>
+    <rect x="68" y="185" width="34" height="7" rx="3.5" fill="#00e5ff"/>
+    <path d="M45 72 h80 M45 96 h58 M45 120 h68" stroke="#00ff88" stroke-width="3.5" stroke-linecap="round"/>
+    <path d="M118 126 l18 18 l34 -42" fill="none" stroke="#7cff6b" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/>
+    <circle cx="138" cy="40" r="5" fill="#00ff88"/>
+    <path d="M-18 40 C-35 70 -35 150 -18 180" fill="none" stroke="#00e5ff" stroke-width="2" opacity="0.7"/>
+    <path d="M-30 28 C-55 68 -55 152 -30 192" fill="none" stroke="#00e5ff" stroke-width="1.5" opacity="0.35"/>
+  </g>
+
+  <!-- title -->
+  <g filter="url(#glow)">
+    <text x="330" y="150" font-family="DejaVu Sans Mono, monospace" font-size="68" font-weight="700" fill="url(#neon)">CYBER-SETTINGS SIMULATOR</text>
+  </g>
+  <text x="334" y="205" font-family="DejaVu Sans, Arial, sans-serif" font-size="30" fill="#c9fff2">Universal Android Settings &amp; Keyboard Fixer</text>
+  <text x="334" y="242" font-family="DejaVu Sans Mono, monospace" font-size="20" fill="#7ddfc8">100% Virtual Sandbox  •  15+ Brand Database  •  Keyboard/IME Repair Simulation  •  --demo Mode</text>
+
+  <!-- badges -->
+  <g font-family="DejaVu Sans Mono, monospace" font-size="17" font-weight="700">
+    <rect x="334" y="278" width="170" height="38" rx="9" fill="#06251d" stroke="#00ff88"/>
+    <text x="358" y="303" fill="#8dffbf">NO REAL ADB</text>
+
+    <rect x="520" y="278" width="170" height="38" rx="9" fill="#062028" stroke="#00e5ff"/>
+    <text x="544" y="303" fill="#9af3ff">15+ BRANDS</text>
+
+    <rect x="706" y="278" width="190" height="38" rx="9" fill="#10240a" stroke="#7cff6b"/>
+    <text x="728" y="303" fill="#caffb0">KEYBOARD FIX</text>
+
+    <rect x="912" y="278" width="150" height="38" rx="9" fill="#1a1024" stroke="#d58cff"/>
+    <text x="938" y="303" fill="#efc8ff">AUTO DEMO</text>
+  </g>
+
+  <!-- corners -->
+  <path d="M28 72 L28 28 L72 28" fill="none" stroke="#00ff88" stroke-width="3"/>
+  <path d="M1372 72 L1372 28 L1328 28" fill="none" stroke="#00e5ff" stroke-width="3"/>
+  <path d="M28 348 L28 392 L72 392" fill="none" stroke="#00e5ff" stroke-width="3"/>
+  <path d="M1372 348 L1372 392 L1328 392" fill="none" stroke="#00ff88" stroke-width="3"/>
+</svg>

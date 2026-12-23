@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="700" viewBox="0 0 1200 700">
+  <rect width="1200" height="700" fill="#0b1114"/>
+  <rect x="20" y="20" width="1160" height="660" rx="14" fill="#050a0a" stroke="#1f6f5a" stroke-width="2"/>
+  <text x="60" y="90" font-family="monospace" font-size="28" fill="#d58cff">[⚡] EXECUTING UNIVERSAL ANDROID KEYBOARD REPAIR ENGINE...</text>
+  <text x="60" y="150" font-family="monospace" font-size="20" fill="#63a98e">0x4821: 9A4F 11C0 E82B 77D1 004F 88A2 3C19 F02E</text>
+  <text x="60" y="210" font-family="monospace" font-size="22" fill="#8fffd2">├─ Flushing Corrupt IME Cache       [############################] 100%</text>
+  <text x="60" y="250" font-family="monospace" font-size="22" fill="#8fffd2">├─ Resetting Gboard / System Keyboard [##########################] 100%</text>
+  <text x="60" y="290" font-family="monospace" font-size="22" fill="#8fffd2">├─ Fixing Touch Latency & Pop-up Flag [##########################] 100%</text>
+  <text x="60" y="330" font-family="monospace" font-size="22" fill="#8fffd2">├─ Enabling Auto-Caps & Spell Checker [##########################] 100%</text>
+  <text x="60" y="370" font-family="monospace" font-size="22" fill="#8fffd2">├─ Syncing Secure Input Table       [############################] 100%</text>
+  <text x="60" y="440" font-family="monospace" font-size="24" fill="#7CFF8A">[✔] KEYBOARD SUCCESSFULLY REPAIRED ON Galaxy S24 Ultra (SM-S928B)!</text>
+  <text x="60" y="640" font-family="monospace" font-size="18" fill="#7a9a90">Placeholder screenshot — replace with assets/screenshot_repair.png (real terminal capture)</text>
+</svg>

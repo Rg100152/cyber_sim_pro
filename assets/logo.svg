@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="512" height="512" viewBox="0 0 512 512" role="img" aria-label="Cyber-Settings Simulator Logo">
+  <defs>
+    <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#061210"/>
+      <stop offset="100%" stop-color="#020707"/>
+    </linearGradient>
+    <linearGradient id="neon" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#00ff88"/>
+      <stop offset="100%" stop-color="#00d4ff"/>
+    </linearGradient>
+    <filter id="glow">
+      <feGaussianBlur stdDeviation="4" result="blur"/>
+      <feMerge>
+        <feMergeNode in="blur"/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
+    <pattern id="grid" width="20" height="20" patternUnits="userSpaceOnUse">
+      <path d="M 20 0 L 0 0 0 20" fill="none" stroke="#103d32" stroke-width="1" opacity="0.5"/>
+    </pattern>
+  </defs>
+  <rect width="512" height="512" rx="96" fill="url(#bg)"/>
+  <rect x="18" y="18" width="476" height="476" rx="82" fill="url(#grid)" stroke="#155244" stroke-width="2"/>
+  <g filter="url(#glow)">
+    <rect x="146" y="96" width="220" height="300" rx="30" fill="#071412" stroke="url(#neon)" stroke-width="5"/>
+    <rect x="172" y="136" width="168" height="190" rx="12" fill="#03100d" stroke="#00e5ff" stroke-width="3"/>
+    <rect x="236" y="344" width="40" height="8" rx="4" fill="#00e5ff"/>
+    <circle cx="256" cy="118" r="5" fill="#00ff88"/>
+    <path d="M206 196 h100 M206 228 h72 M206 260 h84" stroke="#00ff88" stroke-width="5" stroke-linecap="round"/>
+    <path d="M292 266 l24 24 l44 -52" fill="none" stroke="#7cff6b" stroke-width="8" stroke-linecap="round" stroke-linejoin="round"/>
+    <path d="M118 176 C96 216 96 296 118 336" fill="none" stroke="#00e5ff" stroke-width="3" opacity="0.8"/>
+    <path d="M100 156 C72 206 72 306 100 356" fill="none" stroke="#00e5ff" stroke-width="2" opacity="0.4"/>
+    <path d="M394 176 C416 216 416 296 394 336" fill="none" stroke="#00e5ff" stroke-width="3" opacity="0.8"/>
+    <path d="M412 156 C440 206 440 306 412 356" fill="none" stroke="#00e5ff" stroke-width="2" opacity="0.4"/>
+  </g>
+  <text x="256" y="452" text-anchor="middle" font-family="DejaVu Sans Mono, monospace" font-size="34" font-weight="700" fill="#7dffbf">CYBER SIM</text>
+  <text x="256" y="482" text-anchor="middle" font-family="DejaVu Sans Mono, monospace" font-size="16" fill="#7ddfc8">VIRTUAL SANDBOX</text>
+</svg>
