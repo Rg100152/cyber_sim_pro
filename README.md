@@ -22,9 +22,11 @@
 
 This project is a **100% simulated tool**. It runs in an isolated virtual sandbox and makes **zero** calls to real physical USB ports, real `adb` daemons, or host system files. All device models, serial numbers, build IDs, Android IDs, and settings values are procedurally generated for UI showcase, learning, and demonstration purposes only.
 
-## 📸 Screenshot Preview
+## 📸 Screenshots & Demo
 
-> Add your real terminal screenshots to these paths for the best GitHub preview.
+<p align="center">
+  <img src="assets/demo.gif" alt="Cyber-Settings Simulator Demo" width="900">
+</p>
 
 | Main UI / Telemetry | Keyboard Repair Simulation |
 |---|---|
@@ -80,8 +82,9 @@ cyber_sim_pro/
 ├── assets/
 │   ├── banner.svg
 │   ├── logo.svg
-│   ├── screenshot_main.png      # add real screenshot
-│   └── screenshot_repair.png    # add real screenshot
+│   ├── demo.gif
+│   ├── screenshot_main.png
+│   └── screenshot_repair.png
 ├── cyber_sim_pro.py             # main simulator (v4.5, includes --demo)
 ├── SDD.md                       # Software Design Document
 ├── LICENSE                      # MIT License
